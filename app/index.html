@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Mi primer repo</title></head>
+<body>
+<h1>Hola desde Docker</h1>
+<pre id="t">cargando...</pre>
+<script>
+Promise.all(["Hola.txt","chao_mundo.txt"].map(f=>fetch(f).then(r=>r.ok?r.text():"")))
+ .then(a=>document.getElementById("t").textContent=a.filter(Boolean).join("\n"));
+</script>
+</body></html>
