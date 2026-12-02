@@ -4,18 +4,17 @@ Repositorio de práctica del curso: Git + Docker.
 
 ## Estructura
 - `Hola.txt`, `chao_mundo.txt`: archivos para practicar commits y Pull Requests.
-- `app/`: página web estática que lee los textos.
-- `Dockerfile`: imagen con nginx que sirve `app/`.
-- `docker-compose.yml`: levanta el contenedor en el puerto 8080.
+
+- `Dockerfile`: imagen con Alpine que imprime los textos por consola.
+- `docker-compose.yml`: ejecuta el contenedor (`docker compose up --build`).
 
 ## Uso
 ```powershell
 docker build -t mi-primer-repo .
-docker run --rm -p 8080:80 mi-primer-repo
+docker run --rm mi-primer-repo
 # o con compose:
 docker compose up --build
 ```
-Abre http://localhost:8080
 
 ## Ejercicios
 1. Crea una rama: `git switch -c practica-1`
