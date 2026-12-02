@@ -1,4 +1,7 @@
-FROM alpine:3.20
+FROM python:3.12-slim
+
 WORKDIR /app
-COPY Hola.txt chao_mundo.txt ./
-CMD ["sh", "-c", "cat Hola.txt; echo; cat chao_mundo.txt; echo"]
+
+COPY main.py .
+
+CMD ["python", "main.py"]

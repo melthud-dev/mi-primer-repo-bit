@@ -5,7 +5,8 @@ Repositorio de práctica del curso: Git + Docker.
 ## Estructura
 - `Hola.txt`, `chao_mundo.txt`: archivos para practicar commits y Pull Requests.
 
-- `Dockerfile`: imagen con Alpine que imprime los textos por consola.
+- `main.py`: programa en Python que imprime "Hola mundo".
+- `Dockerfile`: imagen `python:3.12-slim` que ejecuta `main.py`.
 - `docker-compose.yml`: ejecuta el contenedor (`docker compose up --build`).
 
 ## Uso
